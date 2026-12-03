@@ -114,7 +114,7 @@ function submitForm(event) {
     } else {data.push(email)}
 
 
-    if (mode == "signup" && password.length < 8) {
+    if (mode == "signin" && password.length < 8) {
 
         document.getElementById("passwordError").innerHTML =
             "Use at least 8 characters.";
