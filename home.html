@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo"> <span>Code</span>Master </div>
+            <nav> <a href="#">Home</a> <a href="./courses.html">Courses</a> <a href="./contact.html">Contact</a> <a
+                    href="./about.html">About</a> <a href="./index.html">Log Out</a> </nav>
+        </div>
+    </header>
+    <div class="wrap">
+        <div class="hero">
+            <div>
+                <h1>Learn to code by finding what's broken.</h1>
+                <p> Step-by-step courses in Python, Data Structures and Algorithms and Backend Development. Learn
+                    through real projects and simple explanations. </p> <a href="#courses" class="btn">Browse
+                    Courses</a> <a href="#path" class="btn">See Roadmap</a>
+            </div>
+            <div class="editor">
+                <h3>average.py</h3>
+                <pre
+                    id="code">
+def average(nums):    
+    total = 0    
+    for n in nums:        
+        total = n    
+    return total / len(nums)
+print(average([4, 8, 6]))</pre>
+                <button class="btn" onclick="runCode()">Run</button>
+                <p id="output">Press Run to see the output.</p>
+            </div>
+        </div>
+    </div> <!-- Courses Section -->
+    <section id="courses">
+        <div class="wrap">
+            <h2>Pick What You Want to Learn</h2>
+            <p> Each course has video lessons, practice problems and projects. </p>
+            <!-- <div class="filters">                <button onclick="showCourses('all')">All</button>                <button onclick="showCourses('beginner')">Beginner</button>                <button onclick="showCourses('intermediate')">                    Intermediate                </button>            </div> -->
+            <div class="grid"></div>
+        </div>
+    </section>
+    <section id="path" class="gray">
+        <div>
+            <h2>Your Learning Roadmap</h2>
+            <p>Follow these steps to improve your coding skills.</p>
+            <ol class="path">
+                <li>
+                    <h3>Learn Python Basics</h3>
+                    <p>Write small programs and understand errors.</p>
+                </li>
+                <li>
+                    <h3>Practice DSA</h3>
+                    <p>Solve coding problems and learn new concepts.</p>
+                </li>
+                <li>
+                    <h3>Build a Backend Project</h3>
+                    <p>Create an API and connect it with a database.</p>
+                </li>
+                <li>
+                    <h3>Prepare for Interviews</h3>
+                    <p>Practice questions and improve your projects.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+    <footer>
+        <div>
+            <p>© 2026 CodeMaster.</p>
+        </div>
+    </footer>
+    <script src="../js/home.js"></script>
+</body>
+
+</html>

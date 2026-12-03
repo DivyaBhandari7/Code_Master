@@ -1,0 +1,174 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0d1220;
+    color: #eaf0ff;
+}
+
+header {
+    background-color: #0d1220;
+    padding: 20px;
+    border-bottom: 1px solid #27314b;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #644dd9;
+}
+
+nav a {
+    text-decoration: none;
+    color: #9aa7c4;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #eaf0ff;
+}
+
+.container {
+    padding: 60px 20px 30px;
+    max-width: 1040px;
+    margin: auto;
+}
+
+h1,
+h2,
+h3 {
+    color: white;
+}
+
+p,
+li {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+.button {
+    display: inline-block;
+    background-color: #8aa4ff;
+    color: #171717;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+section {
+    padding: 40px 0;
+}
+
+.numbers {
+    background-color: #222222;
+    padding: 60px 20px 30px;
+    max-width: 1040px;
+    margin: auto;
+}
+
+.number-box {
+    display: inline-block;
+    width: 22%;
+    background-color: #292929;
+    padding: 10px;
+    margin: 5px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+
+.number-box h2 {
+    color: #8aa4ff;
+}
+
+.column {
+    display: inline-block;
+    width: 45%;
+    vertical-align: top;
+    margin-right: 3%;
+}
+
+.journey {
+    background-color: #292929;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.year {
+    color: #8aa4ff;
+    font-weight: bold;
+}
+
+.card {
+    display: inline-block;
+    background-color: #292929;
+    width: 40%;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.quote {
+    background-color: #292929;
+    padding: 25px;
+    border-radius: 5px;
+}
+
+.cta {
+    background-color: #222222;
+    padding: 25px;
+    margin: 40px 0;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #151c2e;
+    border-top: 1px solid #27314b;
+    padding: 25px;
+    color: #9aa7c4;
+}
+
+footer div {
+    max-width: 1040px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* For mobile screens */
+@media (max-width: 700px) {
+    .container {
+        width: 90%;
+    }
+
+    nav {
+        float: none;
+        margin-top: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .number-box {
+        width: 45%;
+    }
+
+    .column {
+        width: 100%;
+    }
+
+    .card {
+        width: 90%;
+    }
+}

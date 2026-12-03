@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+
+<body>
+    <h1>CodeMaster</h1>
+    <p>Learn Python, DSA and backend development.</p> <button class="open-btn" onclick="openLogin()">Login</button>
+    <div class="backdrop" id="backdrop">
+        <div class="modal"> <button class="close" onclick="closeLogin()">×</button>
+            <div class="badge">● Member access</div>
+            <h2 id="title">Welcome back!</h2>
+            <p class="lead" id="lead"> Sign in to open your courses, track your progress and continue learning. </p>
+            <form onsubmit="submitForm(event)">
+                <div id="nameBox" class="hidden"> <label>Full name</label> <input type="text" id="name"
+                        placeholder="Your name">
+                    <div class="err" id="nameError"></div>
+                </div> <label>Email address</label> <input type="email" id="email" placeholder="your.email@example.com">
+                <div class="err" id="emailError"></div> <label>Password</label>
+                <div class="field"> <input type="password" id="password" placeholder="Enter your password"> <button
+                        type="button" class="show" onclick="showPassword()" id="show"> show </button> </div>
+                <div class="err" id="passwordError"></div> <button type="button" class="forgot" id="forgot"
+                    onclick="forgotPassword()"> Forgot your password? </button> <button type="submit" class="submit"
+                    id="submit"> Sign in </button>
+                <div class="status" id="trueStatus"></div>
+                <div class="err" id="falseStatus"></div>
+            </form>
+            <div class="bottom"> <span id="switchText"> New to Code and Debug? </span> <button class="switch"
+                    onclick="changeMode()" id="switch"> Create an account </button> </div>
+        </div>
+    </div>
+    <script src="../js/login.js"></script>
+</body>
+
+</html>
